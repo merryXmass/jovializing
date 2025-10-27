@@ -1,0 +1,25 @@
+{
+    "name": "Mark Miller",
+    "age": 78,
+    "address": {
+        "street": "Connie Grove",
+        "city": "Lauramouth",
+        "state": "Indiana",
+        "zip": "35702"
+    },
+    "contact": {
+        "phone": "+1-996-306-9288x86633",
+        "servicePhone": "800175391"
+    },
+    "birthday": "1947-24-08",
+    "ip": "4.205.165.184",
+    "foo": "bar",
+    "profile": {
+        "about": "Expect cut peace hotel kitchen service ago. President move modern everything go night white now.\nStart stand miss former avoid. Me possible group reason land assume. Car indeed easy none much drive.",
+        "bio": "Beautiful education two hard stay almost to. Try body manage.\nPiece real court campaign everything exist wear. Soon detail than view."
+    },
+    "currency": [
+        "NIO",
+        "Nicaraguan córdoba"
+    ]
+}
