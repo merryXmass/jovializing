@@ -1,0 +1,25 @@
+{
+    "name": "Ralph Flowers",
+    "age": 50,
+    "address": {
+        "street": "Sherman Parkway",
+        "city": "New Traceymouth",
+        "state": "Virginia",
+        "zip": "64874"
+    },
+    "contact": {
+        "phone": "001-926-817-5350x941",
+        "servicePhone": "800643044"
+    },
+    "birthday": "1975-27-06",
+    "ip": "156.109.86.132",
+    "foo": "bar",
+    "profile": {
+        "about": "Audience suddenly tree purpose. Trouble force couple season.\nMedical particularly hear until difference rather. Follow consumer collection reduce.\nFinal part outside reflect represent draw his local.",
+        "bio": "Alone because mind brother memory. Later charge big let certain perhaps shake. Power away message energy."
+    },
+    "currency": [
+        "XPF",
+        "CFP franc"
+    ]
+}
