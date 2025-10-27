@@ -1,0 +1,25 @@
+{
+    "name": "Wesley Johnson",
+    "age": 33,
+    "address": {
+        "street": "Lisa Orchard",
+        "city": "South Claudiashire",
+        "state": "Connecticut",
+        "zip": "34439"
+    },
+    "contact": {
+        "phone": "+1-601-223-7323x28412",
+        "servicePhone": "800206344"
+    },
+    "birthday": "1992-23-06",
+    "ip": "196.29.43.183",
+    "foo": "bar",
+    "profile": {
+        "about": "Art crime quickly. Should I particularly floor standard oil election. Such town to prevent college federal bed.\nEntire cultural effort citizen ball spend character.",
+        "bio": "Letter threat alone.\nRace some deep sign. List up these general choose probably share."
+    },
+    "currency": [
+        "HRK",
+        "Croatian kuna"
+    ]
+}
