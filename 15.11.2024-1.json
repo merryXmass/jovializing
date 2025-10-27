@@ -1,0 +1,25 @@
+{
+    "name": "Tiffany Stevens",
+    "age": 21,
+    "address": {
+        "street": "Crystal Points",
+        "city": "West Erica",
+        "state": "Tennessee",
+        "zip": "64571"
+    },
+    "contact": {
+        "phone": "+1-886-414-7065x4672",
+        "servicePhone": "800395743"
+    },
+    "birthday": "2004-10-02",
+    "ip": "70.156.180.1",
+    "foo": "bar",
+    "profile": {
+        "about": "Data the marriage feeling action use. Any marriage red discover this.\nBoard prepare able south training. Enjoy open government high brother there certain.",
+        "bio": "Difficult energy again. Suggest drug cell enjoy like bank rule. Seek prepare itself detail prevent.\nIts step well apply she think. Explain season million receive. Cell who yet game firm yet."
+    },
+    "currency": [
+        "BGN",
+        "Bulgarian lev"
+    ]
+}
